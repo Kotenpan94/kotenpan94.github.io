@@ -1,1 +1,320 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"/><link rel="icon" href="/favicon.ico"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="theme-color" content="#000000"/><meta name="description" content="Web site created using create-react-app"/><link rel="apple-touch-icon" href="/logo192.png"/><link rel="manifest" href="/manifest.json"/><title>My Dragalia: Events</title><link href="/static/css/2.dc110141.chunk.css" rel="stylesheet"><link href="/static/css/main.e7b32e96.chunk.css" rel="stylesheet"></head><body><noscript>You need to enable JavaScript to run this app.</noscript><div id="root"></div><script>!function(i){function e(e){for(var r,t,n=e[0],o=e[1],u=e[2],a=0,l=[];a<n.length;a++)t=n[a],Object.prototype.hasOwnProperty.call(p,t)&&p[t]&&l.push(p[t][0]),p[t]=0;for(r in o)Object.prototype.hasOwnProperty.call(o,r)&&(i[r]=o[r]);for(s&&s(e);l.length;)l.shift()();return c.push.apply(c,u||[]),f()}function f(){for(var e,r=0;r<c.length;r++){for(var t=c[r],n=!0,o=1;o<t.length;o++){var u=t[o];0!==p[u]&&(n=!1)}n&&(c.splice(r--,1),e=a(a.s=t[0]))}return e}var t={},p={1:0},c=[];function a(e){if(t[e])return t[e].exports;var r=t[e]={i:e,l:!1,exports:{}};return i[e].call(r.exports,r,r.exports,a),r.l=!0,r.exports}a.m=i,a.c=t,a.d=function(e,r,t){a.o(e,r)||Object.defineProperty(e,r,{enumerable:!0,get:t})},a.r=function(e){"undefined"!=typeof Symbol&&Symbol.toStringTag&&Object.defineProperty(e,Symbol.toStringTag,{value:"Module"}),Object.defineProperty(e,"__esModule",{value:!0})},a.t=function(r,e){if(1&e&&(r=a(r)),8&e)return r;if(4&e&&"object"==typeof r&&r&&r.__esModule)return r;var t=Object.create(null);if(a.r(t),Object.defineProperty(t,"default",{enumerable:!0,value:r}),2&e&&"string"!=typeof r)for(var n in r)a.d(t,n,function(e){return r[e]}.bind(null,n));return t},a.n=function(e){var r=e&&e.__esModule?function(){return e.default}:function(){return e};return a.d(r,"a",r),r},a.o=function(e,r){return Object.prototype.hasOwnProperty.call(e,r)},a.p="/";var r=this.webpackJsonpmydragalia=this.webpackJsonpmydragalia||[],n=r.push.bind(r);r.push=e,r=r.slice();for(var o=0;o<r.length;o++)e(r[o]);var s=n;f()}([])</script><script src="/static/js/2.69379565.chunk.js"></script><script src="/static/js/main.1f9de82a.chunk.js"></script></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Gabe Goldsteen Portfolio</title>
+  <meta name="claude:viewport-fit-sides" content="cover">
+  <meta name="description" content="Gabe Goldsteen is a game designer and UI/UX artist. Games, web apps and pixel art from RIT's Game Design and Development program.">
+  <meta property="og:title" content="Gabe Goldsteen Portfolio">
+  <meta property="og:description" content="Game design, UI/UX and pixel art by Gabe Goldsteen.">
+  <meta property="og:type" content="website">
+  <!-- TODO: add og:image once there is a preview image, e.g. media/og-image.png -->
+  <meta name="theme-color" content="#121019">
+  <link rel="icon" type="image/png" href="media/initials.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Libre+Baskerville:wght@400;700&family=Silkscreen&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="#top" aria-label="Gabe Goldsteen, back to top">
+        <span class="monogram" aria-hidden="true">GG</span>
+        <span class="brand-name">Gabe Goldsteen</span>
+      </a>
+      <nav aria-label="Main">
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <!-- TODO: upload your current resume with this file name -->
+          <li><a class="nav-cta" href="media/gabe-goldsteen-resume.pdf" target="_blank" rel="noopener">Resume</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <canvas class="starfield" aria-hidden="true"></canvas>
+      <div class="wrap">
+        <p class="eyebrow">Game design · UI/UX · Pixel art</p>
+        <h1>Gabe Goldsteen</h1>
+        <!-- TODO: placeholder tagline, adjust to what you're doing now -->
+        <p class="lede">I design game interfaces and draw the pixel art that goes in them. I like planning a project down to the details, then watching it come together.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#projects">See my projects</a>
+          <a class="btn" href="https://github.com/Kotenpan94" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn" href="https://www.linkedin.com/in/gabriel-goldsteen/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="wrap about-grid">
+        <div class="about-text">
+          <div class="section-head">
+            <p class="eyebrow">About</p>
+            <h2 id="about-title">Designing games people enjoy using</h2>
+          </div>
+          <!-- TODO: placeholder bio, update your current status (graduated, job, etc.) -->
+          <p>I'm Gabe, a designer from RIT's Game Design and Development program. I focus on UI/UX for games, web and mobile apps, and I make most of my own pixel art.</p>
+          <p>On team projects I usually end up as the UI/UX designer, the artist, or the person keeping the schedule on track. Often all three.</p>
+          <p class="aside">When I'm not working, I bake, write stories and read.</p>
+
+          <dl class="toolkit">
+            <div>
+              <dt>Design</dt>
+              <dd>
+                <ul class="chips">
+                  <li>UI/UX</li><li>Pixel art</li><li>Prototyping</li><li>User research</li>
+                </ul>
+              </dd>
+            </div>
+            <div>
+              <dt>Engines</dt>
+              <dd>
+                <ul class="chips">
+                  <li>Unity</li><li>MonoGame</li><li>tModLoader</li>
+                </ul>
+              </dd>
+            </div>
+            <div>
+              <dt>Code</dt>
+              <dd>
+                <ul class="chips">
+                  <li>C#</li><li>JavaScript</li><li>HTML &amp; CSS</li><li>Flutter / Dart</li><li>Firebase</li>
+                </ul>
+              </dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- TODO: swap the canvas for <img src="media/your-photo.jpg" alt="Gabe Goldsteen"> -->
+        <figure class="portrait">
+          <canvas class="scene" data-seed="portrait" data-hue="250" aria-hidden="true"></canvas>
+          <figcaption class="tag-placeholder">Your photo here</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section projects" id="projects" aria-labelledby="projects-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Projects</p>
+          <h2 id="projects-title">Selected work</h2>
+        </div>
+
+        <div class="filters" role="group" aria-label="Filter projects">
+          <button class="filter" type="button" data-filter="all" aria-pressed="true">All <span class="count"></span></button>
+          <button class="filter" type="button" data-filter="remakes" aria-pressed="false">Remade in 2026 <span class="count"></span></button>
+          <button class="filter" type="button" data-filter="games" aria-pressed="false">Games <span class="count"></span></button>
+          <button class="filter" type="button" data-filter="web" aria-pressed="false">Web &amp; mobile <span class="count"></span></button>
+          <button class="filter" type="button" data-filter="ux" aria-pressed="false">UX design <span class="count"></span></button>
+        </div>
+        <p id="filter-status" class="sr-only" aria-live="polite"></p>
+
+        <!-- Placeholder images: to use a real screenshot, replace a .thumb's <canvas>
+             with <img src="media/..." alt="Short description of the screenshot"> -->
+        <div class="project-grid">
+
+          <article class="card" data-cat="web remakes">
+            <div class="thumb"><img src="media/star-rail-team-builder.webp" alt="Star Rail Team Builder with four characters in the team slots, the character picker below and the team check panel on the right" loading="lazy" style="object-position: top"></div>
+            <div class="card-body">
+              <p class="meta">2026 remake · First built for IGME 330 · Web</p>
+              <h3>Star Rail Team Builder</h3>
+              <p class="role"><strong>My role:</strong> Designer and developer</p>
+              <p class="desc">My old Genshin Impact team builder, rebuilt for Honkai: Star Rail. Drag four characters into a team, see which roles and elements it covers, add up every ascension material the team needs, and save or share the lineup with a link. All 94 characters are searchable by name, Path or element.</p>
+              <ul class="chips"><li>JavaScript</li><li>Drag and drop</li><li>UI/UX</li></ul>
+              <p class="links">
+                <a href="https://kotenpan94.github.io/star-rail-team-builder/" target="_blank" rel="noopener">Try it live ↗</a>
+                <a href="https://github.com/Kotenpan94/star-rail-team-builder" target="_blank" rel="noopener">Code on GitHub ↗</a>
+              </p>
+            </div>
+          </article>
+
+          <article class="card" data-cat="games remakes">
+            <div class="thumb"><img src="media/shoot-em-up.webp" alt="Shoot 'em Up gameplay: a pixel-art spaceship firing at octopus enemies among asteroids, with hearts and a score counter" loading="lazy"></div>
+            <div class="card-body">
+              <p class="meta">2026 remake · First built for IGME 202 · Web game</p>
+              <h3>Shoot 'em Up</h3>
+              <p class="role"><strong>My role:</strong> Everything, including all the pixel art</p>
+              <p class="desc">A pixel-art space shooter I first made in Unity, rebuilt for the browser with plain JavaScript and HTML5 Canvas. Enemy waves arrive from more sides as you score, and there are two difficulty modes, a best score, sound effects and touch controls for phones.</p>
+              <ul class="chips"><li>JavaScript</li><li>Canvas</li><li>Pixel art</li></ul>
+              <p class="links">
+                <a href="https://kotenpan94.github.io/shoot-em-up/" target="_blank" rel="noopener">Play in the browser ↗</a>
+                <a href="https://github.com/Kotenpan94/shoot-em-up" target="_blank" rel="noopener">Code on GitHub ↗</a>
+              </p>
+            </div>
+          </article>
+
+          <article class="card" data-cat="web remakes">
+            <div class="thumb"><img src="media/rpg-audio-visualizer.webp" alt="RPG Audio Visualizer: a pixel-art knight faces a slime under a glowing frequency ring and rainbow fireworks" loading="lazy"></div>
+            <div class="card-body">
+              <p class="meta">2026 remake · First built for IGME 330 · Web</p>
+              <h3>RPG Audio Visualizer</h3>
+              <p class="role"><strong>My role:</strong> Designer and developer</p>
+              <p class="desc">A battle-music visualizer. Pick a battle theme and a pixel knight squares off against a slime that bounces to the beat, with drum hits landing as damage numbers. Beat detection uses spectral flux, and everything is drawn by hand on a canvas.</p>
+              <ul class="chips"><li>Web Audio</li><li>Canvas</li><li>Pixel art</li></ul>
+              <p class="links">
+                <a href="https://kotenpan94.github.io/rpg-audio-visualizer/" target="_blank" rel="noopener">Try it live ↗</a>
+                <a href="https://github.com/Kotenpan94/rpg-audio-visualizer" target="_blank" rel="noopener">Code on GitHub ↗</a>
+              </p>
+            </div>
+          </article>
+
+          <article class="card" data-cat="web remakes">
+            <div class="thumb thumb--phone"><img src="media/amiibo-finder.webp" alt="Amiibo Finder showing the 8-Bit Link amiibo with its series, collection status and release dates" loading="lazy"></div>
+            <div class="card-body">
+              <p class="meta">2026 remake · First built for IGME 340 · Flutter</p>
+              <h3>Amiibo Finder</h3>
+              <p class="role"><strong>My role:</strong> Designer and developer</p>
+              <p class="desc">Find any amiibo figure or card. Results update as you type, filters narrow by game series, amiibo series or type, and each result shows its release dates around the world. You can also track the ones you own.</p>
+              <ul class="chips"><li>Flutter</li><li>Dart</li><li>REST API</li></ul>
+              <p class="links">
+                <a href="https://kotenpan94.github.io/amiibo-finder/" target="_blank" rel="noopener">Try it live ↗</a>
+                <a href="https://github.com/Kotenpan94/amiibo-finder" target="_blank" rel="noopener">Code on GitHub ↗</a>
+              </p>
+            </div>
+          </article>
+
+          <article class="card" data-cat="web remakes">
+            <div class="thumb thumb--phone"><img src="media/quiz-app.webp" alt="Quiz Time asking 'What is my name?' with Gabriel highlighted as the correct answer" loading="lazy"></div>
+            <div class="card-body">
+              <p class="meta">2026 remake · First built for IGME 340 · Flutter</p>
+              <h3>Quiz Time!</h3>
+              <p class="role"><strong>My role:</strong> Designer and developer</p>
+              <p class="desc">A trivia game that doubles as a study tool. Play the built-in decks, including a Math Sprint that gets harder each round, or make your own. There's an optional timer, and a results screen reviews every question you missed.</p>
+              <ul class="chips"><li>Flutter</li><li>Dart</li><li>Local storage</li></ul>
+              <p class="links">
+                <a href="https://kotenpan94.github.io/quiz-app/" target="_blank" rel="noopener">Try it live ↗</a>
+                <a href="https://github.com/Kotenpan94/quiz-app" target="_blank" rel="noopener">Code on GitHub ↗</a>
+              </p>
+            </div>
+          </article>
+
+          <article class="card" data-cat="games ux">
+            <div class="thumb"><img src="media/chicagonights.png" alt="Chicago Nights title screen: a corkboard with a crime-scene photo, suspect card, map and Play and Quit buttons" loading="lazy"></div>
+            <div class="card-body">
+              <p class="meta">IGME 320 · Team project · Unity</p>
+              <h3>Chicago Nights</h3>
+              <p class="role"><strong>My role:</strong> UI/UX designer and pixel artist</p>
+              <p class="desc">A detective game set in the world of The Dresden Files. You play as Jessica Dresden, search the streets of Chicago for evidence, then head back to your car to piece the case together and name the culprit.</p>
+              <ul class="chips"><li>Unity</li><li>UI/UX</li><li>Pixel art</li></ul>
+              <p class="links">
+                <a href="https://robby301.itch.io/chicago-nights" target="_blank" rel="noopener">Play on itch.io ↗</a>
+                <a href="https://www.youtube.com/watch?v=FK9cR1FrCt8" target="_blank" rel="noopener">Watch the video ↗</a>
+              </p>
+            </div>
+          </article>
+
+          <article class="card" data-cat="games">
+            <div class="thumb"><canvas class="scene" data-seed="terraria" data-hue="150" aria-hidden="true"></canvas><span class="tag-placeholder">terrariamod.jpg</span></div>
+            <div class="card-body">
+              <p class="meta">Team project · Terraria mod</p>
+              <h3>Honey, I Shrunk the Player!</h3>
+              <p class="role"><strong>My role:</strong> Project lead and lead artist</p>
+              <p class="desc">A Terraria mod set in a shrunken-down world full of custom enemies, ending in a custom boss fight. I wrote the team's production schedules, kept everyone in sync and handled the documentation. When our lead artist left mid-semester, I took over the art, which is how I got into pixel art.</p>
+              <ul class="chips"><li>Terraria modding</li><li>Production</li><li>Pixel art</li></ul>
+              <p class="links">
+                <a href="https://www.youtube.com/watch?v=a5QhMeXCFpI" target="_blank" rel="noopener">Watch the video ↗</a>
+              </p>
+            </div>
+          </article>
+
+          <article class="card" data-cat="games ux">
+            <div class="thumb"><img src="media/spellbook.png" alt="Apprentice Spellbook title screen: an open spellbook with the Start button and the instructions page" loading="lazy"></div>
+            <div class="card-body">
+              <p class="meta">IGME 320 · Team project · Unity</p>
+              <h3>Apprentice Spellbook</h3>
+              <p class="role"><strong>My role:</strong> UI/UX designer and team co-lead</p>
+              <p class="desc">A drag-and-drop crafting game set in the Disenchanted series. As a wizard's apprentice, you combine ingredients to brew the right spell recipes.</p>
+              <ul class="chips"><li>Unity</li><li>UI/UX</li><li>Team lead</li></ul>
+              <p class="links">
+                <a href="https://robby301.itch.io/apprentice-spellbook" target="_blank" rel="noopener">Play on itch.io ↗</a>
+              </p>
+            </div>
+          </article>
+
+          <article class="card" data-cat="ux">
+            <div class="thumb"><canvas class="scene" data-seed="discord" data-hue="240" aria-hidden="true"></canvas><span class="tag-placeholder">discordRepliesRework.jpg</span></div>
+            <div class="card-body">
+              <p class="meta">IGME 236 · Solo project · Axure</p>
+              <h3>Discord Reply Rework</h3>
+              <p class="role"><strong>My role:</strong> UX researcher and designer</p>
+              <p class="desc">A redesign of how Discord replies ping people by default. I researched the problem, built user personas, and prototyped a settings toggle that lets you choose whether your replies ping the other person.</p>
+              <ul class="chips"><li>UX research</li><li>Personas</li><li>Prototyping</li></ul>
+              <p class="links">
+                <!-- TODO: rename the PDF in media/ to match this link -->
+                <a href="media/discord-reply-rework.pdf" target="_blank" rel="noopener">Read the research (PDF) ↗</a>
+                <a href="https://l3bqr0.axshare.com/#id=qnmkyr&amp;p=discord_server" target="_blank" rel="noopener">Open the prototype ↗</a>
+              </p>
+            </div>
+          </article>
+
+          <article class="card" data-cat="games">
+            <div class="thumb"><canvas class="scene" data-seed="ghosts" data-hue="265" aria-hidden="true"></canvas><span class="tag-placeholder">ghostImage.jpg</span></div>
+            <div class="card-body">
+              <p class="meta">IGME 202 · Solo project · Unity</p>
+              <h3>Ghost Bootcamp</h3>
+              <p class="role"><strong>My role:</strong> Everything, including all the pixel art</p>
+              <p class="desc">A simulation of ghosts practicing tag for their future jobs in games. The ghost who is "It" chases the nearest ghost, who flees once it gets close. You steer the Evil Ghost with your mouse and can flip any ghost between It and Not It. Every ghost stays in bounds and steers around the lamps, all with physics I wrote myself.</p>
+              <ul class="chips"><li>Unity</li><li>C#</li><li>Steering AI</li></ul>
+              <p class="links">
+                <a href="https://igme-202-2221.github.io/project-2-Kotenpan94/" target="_blank" rel="noopener">Try the simulation ↗</a>
+              </p>
+            </div>
+          </article>
+
+          <article class="card" data-cat="games">
+            <div class="thumb"><canvas class="scene" data-seed="postmortem" data-hue="330" aria-hidden="true"></canvas><span class="tag-placeholder">postmortemvows3.jpg</span></div>
+            <div class="card-body">
+              <p class="meta">IGME 106 · Team project · MonoGame</p>
+              <h3>Postmortem Vows</h3>
+              <p class="role"><strong>My role:</strong> Designer, plus whatever needed an extra hand</p>
+              <p class="desc">A psychological horror game built in MonoGame. Our team planned well and finished with time to spare.</p>
+              <ul class="chips"><li>MonoGame</li><li>C#</li><li>Game design</li></ul>
+              <!-- TODO: add a link (video, repo or download) if you have one -->
+              <p class="links"><span class="none">Link coming soon</span></p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <div class="contact-box">
+          <div class="section-head">
+            <p class="eyebrow">Contact</p>
+            <h2 id="contact-title">Let's work together</h2>
+            <!-- TODO: placeholder, say what kind of roles you're looking for -->
+            <p>I'm open to game design, UI/UX and web roles. The best way to reach me is email or LinkedIn.</p>
+            <!-- TODO: replace with the email you want public -->
+            <p>Email: <span class="email">your.name@example.com</span></p>
+          </div>
+          <div class="actions">
+            <a class="btn btn-primary" href="https://www.linkedin.com/in/gabriel-goldsteen/" target="_blank" rel="noopener">Message me on LinkedIn</a>
+            <a class="btn" href="media/gabe-goldsteen-resume.pdf" target="_blank" rel="noopener">Download resume</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© <span id="year">2026</span> Gabe Goldsteen</span>
+      <span><a href="https://github.com/Kotenpan94" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.linkedin.com/in/gabriel-goldsteen/" target="_blank" rel="noopener">LinkedIn</a></span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
