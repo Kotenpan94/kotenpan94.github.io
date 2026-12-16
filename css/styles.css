@@ -394,6 +394,7 @@ a:hover { color: var(--accent); }
   min-width: 0;
   transition: border-color 0.15s ease, transform 0.15s ease;
 }
+.card[hidden] { display: none; }
 .card:hover { border-color: color-mix(in srgb, var(--accent) 55%, var(--line)); transform: translateY(-2px); }
 
 .thumb {
